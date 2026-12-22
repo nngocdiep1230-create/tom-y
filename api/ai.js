@@ -17,7 +17,7 @@ async function discoverModels() {
     cachedModels = (d.models || [])
       .filter((m) => (m.supportedGenerationMethods || []).includes("generateContent"))
       .map((m) => m.name.replace("models/", ""))
-      .filter((n) => /flash/.test(n) && !/image|tts|live|audio|embed|robotics|computer|native/.test(n))
+      .filter((n) => /flash/.test(n) && !/image|tts|live|audio|embed|robotics|computer|native|omni|preview|exp|thinking/.test(n))
       .sort()
       .reverse();
   } catch (e) {
